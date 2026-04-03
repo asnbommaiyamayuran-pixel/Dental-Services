@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #003d7a, #6ab7ff);
+    color: #fff;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe28c;
+}
+
+header, .glass {
+    width: 85%;
+    max-width: 900px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 16px;
+    padding: 25px 35px;
+    margin: 40px auto;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.35);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+header img {
+    width: 140px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.5);
+}
+
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+ul { padding-left: 20px; }
+
+footer {
+    text-align: center;
+    margin: 40px 0;
+    opacity: 0.85;
+}
+
+.section-block {
+    padding: 45px;
+    text-align: center;
+}
+
+.section-block h2 {
+    font-size: 1.9rem;
+    margin-bottom: 25px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.info-card {
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.info-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.45);
+}
+
+.info-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.18rem;
+}
+
+.info-card p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    line-height: 1.45;
+}
+
+.action-button {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.25);
+    text-decoration: none;
+    color: white;
+    transition: 0.25s;
+}
+
+.action-button:hover {
+    background: rgba(255, 255, 255, 0.45);
+}
+
+/* Reduce card size for services */
+.small-card .info-card {
+    width: 220px; /* Smaller box width */
+    padding: 15px;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Get Cost Button */
+.cost-btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+    background: #0078ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.cost-btn:hover {
+    background: #005fcc;
+}

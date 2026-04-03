@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Appointment | Dr. Logesh</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+input, textarea, select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+    font-size: 15px;
+    backdrop-filter: blur(8px);
+}
+textarea { height: 100px; resize: none; }
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ffe28c;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover { background: #ffce45; }
+::placeholder { color: #e8e8e8; }
+</style>
+
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="education.html">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="skills.html">Skills</a>
+  <a href="workshops.html">Workshops</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="glass">
+
+<h2>Contact Details</h2>
+
+<div style="
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+">
+
+    <p><strong>Phone:</strong> 8300512837</p>
+    <p><strong>Email:</strong> bommslogesh@gmail.com</p>
+    <p><strong>Address:</strong>8/580, Lakshmi Nagar,<br>
+    Vasavi College Post Office,<br>
+    Erode, Tamil Nadu - 638316</p>
+
+</div>
+
+<hr style="border: none; border-top: 1px solid rgba(255,255,255,0.4); margin: 20px 0;">
+
+    <!-- <h2>Contact Details</h2>
+<p><strong>Phone:</strong> 8300512837</p>
+<p><strong>Email:</strong> bommslogesh@gmail.com</p>
+<p><strong>Address:</strong> 8/580, Lakshmi Nagar,<br>
+Vasavi College Post Office,<br>
+Erode, Tamil Nadu - 638316</p>
+
+<hr style="border: none; border-top: 1px solid rgba(255,255,255,0.4); margin: 20px 0;"> -->
+
+<section class="section-block" id="services">
+    <h2>Services Offered</h2>
+
+    <div class="card-container small-card">
+
+        <div class="info-card">
+            <h3>Treatment of Painful Teething</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Treatment of Stained Teeth</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Treatment of Toothache</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Treatment of Cavities</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Root Canal Treatment</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Treatment of Bleeding Gums</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Teeth Cleaning Procedure</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Treatment of Bad Breath</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Teeth Whitening Procedure</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Dental Fillings</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Treatment of Oral Thrush</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Wisdom Tooth Extraction</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+        <div class="info-card">
+            <h3>Management of Dental Hygiene</h3>
+            <button class="cost-btn">Get Cost</button>
+        </div>
+
+    </div>
+</section>
+
+<h2>Book an Appointment</h2>
+<p style="text-align:center; opacity:0.9;">Fill the form below. We will call you to confirm your appointment.</p>
+
+<form action="mailto:bommslogesh@gmail.com" method="POST" enctype="text/plain">
+
+    <input type="text" name="Full Name" placeholder="Full Name" required>
+
+    <input type="tel" name="Mobile Number" placeholder="Mobile Number" required>
+
+    <input type="email" name="Email" placeholder="Email Address">
+
+    <label style="margin-top:10px;">Preferred Appointment Date:</label>
+    <input type="date" name="Appointment Date" required>
+
+    <label>Preferred Time:</label>
+    <input type="time" name="Preferred Time" required>
+
+    <textarea name="Reason" placeholder="Tell us your reason for visit (Optional)..."></textarea>
+
+    <button type="submit">Send Appointment Request</button>
+</form>
+
+</div>
+
+<footer>© 2025 Dr. Bommanna Logesh. All Rights Reserved.</footer>
+
+</body>
+</html>
